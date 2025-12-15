@@ -54,7 +54,6 @@ EXPOSE 3000
 CMD ["npm", "run", "dev"]
 
  83 changes: 83 additions & 0 deletions83  
-Radwan/Radwan/app.js
 Viewed
 Original file line number	Diff line number	Diff line change
 @@ -0,0 +1,83 @@
@@ -142,7 +141,6 @@ app.get("/search", async (req, res) => {
   }
 });
  22 changes: 22 additions & 0 deletions22  
-Radwan/Radwan/docker-compose.yml
 Viewed
 Original file line number	Diff line number	Diff line change
 @@ -0,0 +1,22 @@
@@ -193,7 +191,6 @@ Viewed
 Large diffs are not rendered by default.
 
  23 changes: 23 additions & 0 deletions23  
-Radwan/Radwan/package.json
 Viewed
 Original file line number	Diff line number	Diff line change
 @@ -0,0 +1,23 @@
@@ -221,7 +218,6 @@ Original file line number	Diff line number	Diff line change
   }
 }
  56 changes: 56 additions & 0 deletions56  
-Radwan/Radwan/views/books.ejs
 Viewed
 Original file line number	Diff line number	Diff line change
 @@ -0,0 +1,56 @@
@@ -282,7 +278,6 @@ Original file line number	Diff line number	Diff line change
 </body>
 </html>
  41 changes: 41 additions & 0 deletions41  
-Radwan/Radwan/views/index.ejs
 Viewed
 Original file line number	Diff line number	Diff line change
 @@ -0,0 +1,41 @@
@@ -328,7 +323,6 @@ Original file line number	Diff line number	Diff line change
 </body>
 </html>
  211 changes: 211 additions & 0 deletions211  
-Radwan/Radwan/views/style.css
 Viewed
 Original file line number	Diff line number	Diff line change
 @@ -0,0 +1,211 @@
@@ -544,7 +538,6 @@ td button { padding: 5px 10px; font-size: 13px; }
 #reg{ margin-top: 120px; }
 #log{ margin-top: 90px; }
  21 changes: 21 additions & 0 deletions21  
-Radwan/Radwan/views/success.ejs
 Viewed
 Original file line number	Diff line number	Diff line change
 @@ -0,0 +1,21 @@
